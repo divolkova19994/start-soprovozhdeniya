@@ -410,6 +410,15 @@
     .video-frame { position: relative; aspect-ratio: 16 / 9; background: var(--surface-strong); }
     .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .video-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 16px 16px; }
+    
+    .video-cover { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; text-decoration:none; color:#fff; text-align:center; padding:20px; background:linear-gradient(145deg,#2b2118,#57402a 55%,#8a6a45); }
+    .video-cover.alt { background:linear-gradient(145deg,#1e2a2b,#33504e 55%,#5f837d); }
+    .video-cover img.cover-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .video-cover .shade { position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55)); }
+    .video-cover .play { position:relative; width:72px; height:72px; border-radius:50%; background:rgba(255,255,255,.94); color:#2b2118; display:flex; align-items:center; justify-content:center; font-size:30px; padding-left:5px; box-shadow:0 10px 30px rgba(0,0,0,.35); transition:transform .15s ease; }
+    .video-cover:hover .play, .video-cover:active .play { transform:scale(1.08); }
+    .video-cover .cover-title { position:relative; font-size:19px; font-weight:800; line-height:1.25; text-shadow:0 2px 10px rgba(0,0,0,.45); }
+    .video-cover .cover-sub { position:relative; font-size:13px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; opacity:.92; }
     .video-meta strong { font-size: 15px; }
     .video-meta a { color: var(--gold-deep); font-size: 13px; font-weight: 750; text-decoration: none; }
 
@@ -765,11 +774,11 @@
             <h3>Посмотри перед первой тренировкой</h3>
             <div class="video-grid">
               <article class="video-card">
-                <div class="video-frame"><iframe title="Как подобрать рабочий вес" data-src="https://player.vimeo.com/video/461800364?h=cdee0339ee" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+                <div class="video-frame"><a class="video-cover" href="https://vimeo.com/461800364/cdee0339ee" target="_blank" rel="noopener" aria-label="Смотреть видео: Как подобрать рабочий вес"><span class="play">&#9654;</span><span class="cover-title">Как подобрать рабочий вес</span><span class="cover-sub">Смотреть видео</span></a></div>
                 <div class="video-meta"><strong>Рабочие веса</strong><a href="https://vimeo.com/461800364/cdee0339ee" target="_blank" rel="noopener">Vimeo ↗</a></div>
               </article>
               <article class="video-card">
-                <div class="video-frame"><iframe title="Пример работы в отказ" data-src="https://player.vimeo.com/video/1233809615?h=abf85bfb18" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+                <div class="video-frame"><a class="video-cover alt" href="https://vimeo.com/1233809615/abf85bfb18" target="_blank" rel="noopener" aria-label="Смотреть видео: Пример работы в отказ"><img class="cover-img" src="https://i.vimeocdn.com/video/2209589405-1bfdb54672d6aa1d991a1ce2a9e4652ec14495b9df72656c9b20314fa287c03f-d_960?region=us" alt="" loading="lazy"><span class="shade"></span><span class="play">&#9654;</span><span class="cover-title">Пример работы в отказ</span><span class="cover-sub">Смотреть видео</span></a></div>
                 <div class="video-meta"><strong>Работа в отказ</strong><a href="https://vimeo.com/1233809615/abf85bfb18?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div>
               </article>
             </div>
@@ -825,10 +834,10 @@
           <div class="video-section">
             <h3>Как снимать отчёт по форме</h3>
             <div class="video-grid">
-              <article class="video-card"><div class="video-frame"><iframe title="Фронтальная поза" data-src="https://player.vimeo.com/video/1233818002?h=943cd055d5" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="video-meta"><strong>Фронтальная поза</strong><a href="https://vimeo.com/1233818002/943cd055d5?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
-              <article class="video-card"><div class="video-frame"><iframe title="Поза сзади" data-src="https://player.vimeo.com/video/1233817571?h=d8bc2ad671" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="video-meta"><strong>Поза сзади</strong><a href="https://vimeo.com/1233817571/d8bc2ad671?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
-              <article class="video-card"><div class="video-frame"><iframe title="Как раскрыть широчайшие" data-src="https://player.vimeo.com/video/1233818338?h=479c164838" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="video-meta"><strong>Как раскрыть широчайшие</strong><a href="https://vimeo.com/1233818338/479c164838?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
-              <article class="video-card"><div class="video-frame"><iframe title="Пример отчётов" data-src="https://player.vimeo.com/video/1233822171?h=7f7bc74e9f" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="video-meta"><strong>Пример отчётов</strong><a href="https://vimeo.com/1233822171/7f7bc74e9f?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
+              <article class="video-card"><div class="video-frame"><a class="video-cover" href="https://vimeo.com/1233818002/943cd055d5" target="_blank" rel="noopener" aria-label="Смотреть видео: Фронтальная поза"><span class="play">&#9654;</span><span class="cover-title">Фронтальная поза</span><span class="cover-sub">Смотреть видео</span></a></div><div class="video-meta"><strong>Фронтальная поза</strong><a href="https://vimeo.com/1233818002/943cd055d5?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
+              <article class="video-card"><div class="video-frame"><a class="video-cover alt" href="https://vimeo.com/1233817571/d8bc2ad671" target="_blank" rel="noopener" aria-label="Смотреть видео: Поза сзади"><span class="play">&#9654;</span><span class="cover-title">Поза сзади</span><span class="cover-sub">Смотреть видео</span></a></div><div class="video-meta"><strong>Поза сзади</strong><a href="https://vimeo.com/1233817571/d8bc2ad671?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
+              <article class="video-card"><div class="video-frame"><a class="video-cover" href="https://vimeo.com/1233818338/479c164838" target="_blank" rel="noopener" aria-label="Смотреть видео: Как раскрыть широчайшие"><span class="play">&#9654;</span><span class="cover-title">Как раскрыть широчайшие</span><span class="cover-sub">Смотреть видео</span></a></div><div class="video-meta"><strong>Как раскрыть широчайшие</strong><a href="https://vimeo.com/1233818338/479c164838?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
+              <article class="video-card"><div class="video-frame"><a class="video-cover alt" href="https://vimeo.com/1233822171/7f7bc74e9f" target="_blank" rel="noopener" aria-label="Смотреть видео: Пример отчётов"><span class="play">&#9654;</span><span class="cover-title">Пример отчётов</span><span class="cover-sub">Смотреть видео</span></a></div><div class="video-meta"><strong>Пример отчётов</strong><a href="https://vimeo.com/1233822171/7f7bc74e9f?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" rel="noopener">Vimeo ↗</a></div></article>
             </div>
 
             <details class="shooting-guide">
